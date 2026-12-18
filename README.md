@@ -1,20 +1,15 @@
 # Hi, I'm João Graça 👋
 
-Frontend Engineer based in Portugal | React・JavaScript・TypeScript・Node.JS
+Frontend Developer based in Portugal with 9+ years of experience building web apps with **React**, **TypeScript**, and **Node.js**. Currently open to new opportunities.
 
-#### 📫 Let's Connect
-[Portfolio](https://joaograca.dev/) ・ [LinkedIn](https://www.linkedin.com/in/jcggraca/) ・ [Gitlab](https://gitlab.com/jcggraca)
+🎮 Game dev hobbyist · 🎓 Studying Computer Engineering at Universidade Aberta
 
-<!--
-**jcggraca/jcggraca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Featured projects
+- [**Lexiwordle**](https://…): bilingual Wordle, one guess on a Portuguese and an English board at once (SolidJS, SQLite)
+- [**Book Haven**](https://…): self-hostable bookstore with Stripe checkout (React, Fastify, Drizzle) · *WIP*
+- [**Balance**](https://…): personal finance PWA (React, TypeScript)
 
-Here are some ideas to get you started:
+> Most of my repositories live on [GitLab](https://gitlab.com/jcggraca).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Let's connect
+[Portfolio](https://joaograca.dev/) · [LinkedIn](https://www.linkedin.com/in/jcggraca/) · [GitLab](https://gitlab.com/jcggraca)
